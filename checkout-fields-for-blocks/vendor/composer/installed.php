@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpdesk/checkout-fields-for-blocks',
-        'pretty_version' => '1.4.1',
-        'version' => '1.4.1.0',
-        'reference' => '206d18c3886789d1c3fbe997ac2c061e91e410f9',
+        'pretty_version' => '1.4.2',
+        'version' => '1.4.2.0',
+        'reference' => '21c6e61f35ed95386eb677c0675fc08800253c29',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'wpdesk/checkout-fields-for-blocks' => array(
-            'pretty_version' => '1.4.1',
-            'version' => '1.4.1.0',
-            'reference' => '206d18c3886789d1c3fbe997ac2c061e91e410f9',
+            'pretty_version' => '1.4.2',
+            'version' => '1.4.2.0',
+            'reference' => '21c6e61f35ed95386eb677c0675fc08800253c29',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

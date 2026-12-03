@@ -83,7 +83,7 @@ class OrderAdmin implements Hookable {
 			$editable  = $this->has_editor( $settings );
 			$display   = $this->registry->get( $type )->format_for_display( $value, $settings, $order );
 			$fields[]  = [
-				'label'   => $settings->get_field_name(),
+				'label'   => $settings->get_label() !== '' ? $settings->get_label() : $settings->get_field_name(),
 				'key'     => $meta_name,
 				'edit'    => $editable,
 				'html'    => $editable ? $this->registry->render_admin_editor( $type, $settings, $value, $order ) : '',

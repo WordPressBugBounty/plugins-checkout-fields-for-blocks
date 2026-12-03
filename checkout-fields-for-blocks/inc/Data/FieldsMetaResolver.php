@@ -86,7 +86,7 @@ class FieldsMetaResolver {
 		}
 
 		return [
-			'label'   => $field_name,
+			'label'   => $field_settings->get_label() !== '' ? $field_settings->get_label() : $field_name,
 			'kind'    => $display_value->get_kind(),
 			'value'   => $display_value->get_value(),
 			'display' => $display_value->get_label(),
